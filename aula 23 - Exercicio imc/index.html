@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Calcular IMC</title>
+    </head>
+
+    <body>
+        <main>
+            <div id="container">
+
+                <div class="cabecalho">
+                    <h2>Tabela IMC</h2>
+                </div>
+                
+                <div class="area-text">
+                    <div class="area-esquerda">
+
+                        <h3>IMC</h3>
+
+                        <div>Menos do que 18.5</div>
+                        <div>Entre 18,5 e 24.9</div>
+                        <div>Entre 25 e 29.9</div>
+                        <div>Entre 30 e 34.9</div>
+                        <div>Entre 35 e 39.9</div>
+                        <div>Mais do que 40</div>
+                    </div>
+                    
+                    <div class="area-direita">
+                        <h3>Resultado</h3>
+                        
+                        <div>Abaixo do peso</div>
+                        <div>Peso normal</div>
+                        <div>Sobrepeso</div>
+                        <div>Obesidade grau 1</div>
+                        <div>Obesidade grau 2</div>
+                        <div>Obesidade grau 3</div>
+                    </div>
+                
+                </div>
+
+                <h2>Calcaule seu IMC</h2>
+
+                <form class="formulario" action="" method="get">
+                    <label for="peso">Peso:</label>
+                    <input type="number" id="peso" name="peso" />
+
+                    <label for="altura">Altura:</label>
+                    <input type="number" id="altura" name="altura"/>
+                </form>
+
+                <button class="botao-calcular">Calcular</button>
+                
+                <div class="resultado"></div>
+            </div>
+
+        </main>
+
+        <script src="codigo.js"></script>
+    </body>
+
+</html>

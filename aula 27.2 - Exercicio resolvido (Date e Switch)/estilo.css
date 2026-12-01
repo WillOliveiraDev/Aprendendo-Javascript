@@ -1,0 +1,20 @@
+/* Formatação no Geral */
+*{
+    font-size: 35px;
+    background: rgb(183, 186, 241);
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Formatação Semana */
+.container h1{
+    border-radius: 20px;
+    padding: 25px;
+    background: white;
+}
